@@ -1,6 +1,21 @@
 {
- "generatedAt": 1796581229131,
+ "generatedAt": 1796616068124,
  "chains": [
+  {
+   "id": "session-f370d1dc-95f0-4c75-80db-e96785effda5",
+   "members": [
+    "session-f370d1dc-95f0-4c75-80db-e96785effda5"
+   ],
+   "size": 1,
+   "runtimes": [
+    "DSH"
+   ],
+   "startTs": 1793522684.583,
+   "lastTs": 1796616068.124,
+   "running": true,
+   "peak": 1,
+   "peakTs": 1793522684.583
+  },
   {
    "id": "session-9d154047-63b6-4df9-98fc-ca4aad5ca2c9",
    "members": [
@@ -19,7 +34,7 @@
     "DSH"
    ],
    "startTs": 1796483261.549,
-   "lastTs": 1796581229.131,
+   "lastTs": 1796616035.6,
    "running": false,
    "peak": 6,
    "peakTs": 1796560400.979
@@ -38,21 +53,6 @@
    "running": false,
    "peak": 1,
    "peakTs": 1796560002.976
-  },
-  {
-   "id": "session-f370d1dc-95f0-4c75-80db-e96785effda5",
-   "members": [
-    "session-f370d1dc-95f0-4c75-80db-e96785effda5"
-   ],
-   "size": 1,
-   "runtimes": [
-    "DSH"
-   ],
-   "startTs": 1793522684.583,
-   "lastTs": 1796571591.704,
-   "running": false,
-   "peak": 1,
-   "peakTs": 1793522684.583
   },
   {
    "id": "session-926dc99a-2bbd-446c-a922-f5f2f7978681",
@@ -3998,12 +3998,16 @@
     [
      1796580868.0,
      1796581229.0
+    ],
+    [
+     1796616036.0,
+     1796616036.0
     ]
    ],
    "lastTool": "ops_bash",
-   "lastTs": 1796581229.131,
-   "lastKind": "turn/end",
-   "ended": true,
+   "lastTs": 1796616035.6,
+   "lastKind": "session/end-seed",
+   "ended": false,
    "createdAt": 1796483261.549,
    "reportTs": 0.0,
    "checkedTs": 0.0,
@@ -5473,12 +5477,16 @@
     [
      1796570703.0,
      1796571592.0
+    ],
+    [
+     1796616068.0,
+     1796616068.0
     ]
    ],
    "lastTool": "ops_bash",
-   "lastTs": 1796571591.704,
-   "lastKind": "turn/end",
-   "ended": true,
+   "lastTs": 1796616068.124,
+   "lastKind": "session/end-seed",
+   "ended": false,
    "createdAt": 1793522684.583,
    "reportTs": 0.0,
    "checkedTs": 0.0,
